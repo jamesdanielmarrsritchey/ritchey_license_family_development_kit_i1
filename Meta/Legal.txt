@@ -1,0 +1,7 @@
+# Legal
+
+Copyright © James Daniel Marrs Ritchey.
+
+## Licensing
+
+This project is hereby licensed under the Ritchey Verbatim License v5 license. A copy of the license text can be found at "/Meta/License Texts/Ritchey Verbatim License v5.txt".

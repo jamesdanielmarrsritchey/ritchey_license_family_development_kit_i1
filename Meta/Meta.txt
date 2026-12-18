@@ -1,0 +1,9 @@
+# Meta
+
+Name: Ritchey License Family Development Kit
+Implementation: 1797612658
+Version: 4.1
+Release Type: Working Draft
+Long Identifier: Ritchey License Family Development Kit i1797612658 v4.1
+Short Identifier: RLFDKi1797612658v4.1
+Author: James Daniel Marrs Ritchey

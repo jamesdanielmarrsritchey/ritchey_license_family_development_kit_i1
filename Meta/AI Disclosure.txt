@@ -1,0 +1,5 @@
+# AI Disclosure
+
+This file is optionally used to indicate if the project contains AI-generated materials by classifying it in accordance with the Ritchey AI Disclosure Specification.
+
+Classification: Class 2

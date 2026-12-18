@@ -1,0 +1,26 @@
+Ritchey Personal Use Only License v5
+
+(IMPORT: License Definitions Statement)
+(IMPORT: Personal Use Definition)
+
+(IMPORT: Offer Statement)
+
+(IMPORT: Acceptance Statement)
+
+(IMPORT: Permissions Statement)
+
+(IMPORT: Personal Use Permission)
+
+(IMPORT: Restrictions Statement)
+
+(IMPORT: Impositions Statement)
+
+(IMPORT: License Disclaimer Statement)
+
+(IMPORT: Revocation Statement)
+
+(IMPORT: Governance Statement)
+
+(IMPORT: Interpretation Statement)
+
+(IMPORT: License Meta Statement)

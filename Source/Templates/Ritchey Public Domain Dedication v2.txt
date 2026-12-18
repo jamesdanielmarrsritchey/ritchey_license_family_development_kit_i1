@@ -1,0 +1,9 @@
+Ritchey Public Domain Dedication v2
+
+(IMPORT: Dedication Definitions Statement)
+
+(IMPORT: Dedication Statement)
+
+(IMPORT: Dedication Disclaimer Statement)
+
+(IMPORT: Dedication Meta Statement)

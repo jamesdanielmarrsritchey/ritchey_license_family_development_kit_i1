@@ -1,0 +1,8 @@
+# History
+
+- Project started July 13, 2024.
+- Version 1 completed July 14, 2024.
+- Version 2 completed July 14, 2024.
+- Version 3 completed July 15, 2024.
+- Version 4 completed December 22, 2024.
+- Version 4.1 completed December 18, 2026.

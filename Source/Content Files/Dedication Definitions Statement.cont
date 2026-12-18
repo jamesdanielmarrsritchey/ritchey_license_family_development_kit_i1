@@ -1,0 +1,15 @@
+Name: License Definitions Statement
+Description: Reusable legal statement.
+Content:
+"
+DEFINITIONS
+
+Any definitions provided within this document overrule any external definitions.
+
+- Creative Work means material this document is regarding.
+- Dedication Author means the legal entities whom created this dedication text.
+- Recipient means a legal entity receiving the Creative Work.
+- Dedicator means the legal entities whom hold Copyright, and related rights, in the Creative Work.
+- Material means material which is not part of the Creative Work, or provided by the Dedicator to the Recipient.
+- Public Domain means a societal reservoir of Material that is no longer protected by Copyright, and related rights, making it freely usable by all members of the society. 
+"

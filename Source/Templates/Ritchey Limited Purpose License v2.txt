@@ -1,0 +1,26 @@
+Ritchey Limited Purpose License v2
+
+(IMPORT: License Definitions Statement)
+(IMPORT: Artificial Intelligence Definition)
+
+(IMPORT: Offer Statement)
+
+(IMPORT: Acceptance Statement)
+
+(IMPORT: Permissions Statement)
+
+(IMPORT: Restrictions Statement)
+
+(IMPORT: Use Case Restriction)
+
+(IMPORT: Impositions Statement)
+
+(IMPORT: License Disclaimer Statement)
+
+(IMPORT: Revocation Statement)
+
+(IMPORT: Governance Statement)
+
+(IMPORT: Interpretation Statement)
+
+(IMPORT: License Meta Statement)

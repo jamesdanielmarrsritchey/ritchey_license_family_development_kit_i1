@@ -1,0 +1,3 @@
+# Description
+
+Ritchey License Family Development Kit is the official tool used to generate licences, public domain dedications, and other legal statements in the Ritchey license family.
